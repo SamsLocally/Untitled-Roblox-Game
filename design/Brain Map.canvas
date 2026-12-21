@@ -1,0 +1,202 @@
+{
+ "nodes": [
+  {
+   "id": "home",
+   "type": "file",
+   "file": "Home.md",
+   "x": -200,
+   "y": -150,
+   "width": 400,
+   "height": 300,
+   "color": "4"
+  },
+  {
+   "id": "systems",
+   "type": "file",
+   "file": "02 Systems/Systems.md",
+   "x": 500,
+   "y": -40,
+   "width": 300,
+   "height": 80,
+   "color": "5"
+  },
+  {
+   "id": "lore",
+   "type": "file",
+   "file": "04 Lore/Lore.md",
+   "x": 309,
+   "y": 304,
+   "width": 300,
+   "height": 80,
+   "color": "6"
+  },
+  {
+   "id": "maps",
+   "type": "file",
+   "file": "03 Maps/Maps.md",
+   "x": -150,
+   "y": 447,
+   "width": 300,
+   "height": 80,
+   "color": "4"
+  },
+  {
+   "id": "rules",
+   "type": "file",
+   "file": "05 Rules/Rules.md",
+   "x": -609,
+   "y": 304,
+   "width": 300,
+   "height": 80,
+   "color": "1"
+  },
+  {
+   "id": "plans",
+   "type": "file",
+   "file": "01 Plans/Plans.md",
+   "x": -800,
+   "y": -40,
+   "width": 300,
+   "height": 80,
+   "color": "3"
+  },
+  {
+   "id": "updates",
+   "type": "file",
+   "file": "06 Updates/Updates.md",
+   "x": -609,
+   "y": -384,
+   "width": 300,
+   "height": 80,
+   "color": "5"
+  },
+  {
+   "id": "skills",
+   "type": "file",
+   "file": "08 Skills/Skills.md",
+   "x": -150,
+   "y": -527,
+   "width": 300,
+   "height": 80,
+   "color": "2"
+  },
+  {
+   "id": "references",
+   "type": "file",
+   "file": "07 References/References.md",
+   "x": 309,
+   "y": -384,
+   "width": 300,
+   "height": 80
+  },
+  {
+   "id": "note",
+   "type": "text",
+   "text": "**Brain Map**\nDrag notes in from the file list and draw arrows between them.\nGraph view (Ctrl/Cmd+G) builds the automatic version from your links.",
+   "x": -250,
+   "y": -850,
+   "width": 500,
+   "height": 140
+  },
+  {
+   "id": "Plans Board",
+   "type": "file",
+   "file": "Boards/Plans Board.md",
+   "x": -1250,
+   "y": -40,
+   "width": 300,
+   "height": 80
+  },
+  {
+   "id": "Updates Board",
+   "type": "file",
+   "file": "Boards/Updates Board.md",
+   "x": -1059,
+   "y": -384,
+   "width": 300,
+   "height": 80
+  },
+  {
+   "id": "inbox",
+   "type": "file",
+   "file": "00 Inbox/Inbox.md",
+   "x": -650,
+   "y": -850,
+   "width": 300,
+   "height": 80,
+   "color": "1"
+  },
+  {
+   "id": "sessions",
+   "type": "file",
+   "file": "09 Sessions/Sessions.md",
+   "x": 350,
+   "y": -850,
+   "width": 300,
+   "height": 80,
+   "color": "2"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e-systems",
+   "fromNode": "home",
+   "toNode": "systems"
+  },
+  {
+   "id": "e-lore",
+   "fromNode": "home",
+   "toNode": "lore"
+  },
+  {
+   "id": "e-maps",
+   "fromNode": "home",
+   "toNode": "maps"
+  },
+  {
+   "id": "e-rules",
+   "fromNode": "home",
+   "toNode": "rules"
+  },
+  {
+   "id": "e-plans",
+   "fromNode": "home",
+   "toNode": "plans"
+  },
+  {
+   "id": "e-updates",
+   "fromNode": "home",
+   "toNode": "updates"
+  },
+  {
+   "id": "e-skills",
+   "fromNode": "home",
+   "toNode": "skills"
+  },
+  {
+   "id": "e-references",
+   "fromNode": "home",
+   "toNode": "references"
+  },
+  {
+   "id": "e-pb",
+   "fromNode": "plans",
+   "toNode": "Plans Board"
+  },
+  {
+   "id": "e-ub",
+   "fromNode": "updates",
+   "toNode": "Updates Board"
+  },
+  {
+   "id": "e-inbox",
+   "fromNode": "home",
+   "toNode": "inbox"
+  },
+  {
+   "id": "e-sessions",
+   "fromNode": "home",
+   "toNode": "sessions"
+  }
+ ]
+}
