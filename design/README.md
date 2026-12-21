@@ -25,17 +25,22 @@ Settings, Community plugins, Turn on community plugins, Browse. Install and enab
 Templates, Canvas and Graph view are built in and already switched on.
 
 ## 3. How the vault is laid out
+Folders are numbered so they sort in a sensible order.
+
 | Folder | What goes in it |
 | --- | --- |
-| `Systems/` | Gameplay and technical systems |
-| `Lore/` | World, factions, entities, characters |
-| `Maps/` | Facilities, zones, level layouts |
-| `Rules/` | RP rules, team rules, moderation |
-| `Plans/` | Roadmaps, milestones, feature plans |
-| `Updates/` | One note per update or release |
-| `Skills/` | What you're learning and resources |
-| `References/` | Inspiration: games, art, sounds, videos |
+| `00 Inbox/` | Anything not sorted yet |
+| `01 Plans/` | Roadmaps, milestones, feature plans |
+| `02 Systems/` | Gameplay and technical systems |
+| `03 Maps/` | Facilities, zones, level layouts |
+| `04 Lore/` | World, factions, entities, characters |
+| `05 Rules/` | RP rules, team rules, moderation |
+| `06 Updates/` | One note per update or release |
+| `07 References/` | One note per reference: games, art, audio, video, models, docs, tutorials |
+| `08 Skills/` | What you're learning and resources |
+| `09 Sessions/` | A log of each working session with Claude |
 | `Boards/` | Kanban boards |
+| `_Attachments/` | The actual files: `Images/`, `Video/`, `Audio/`, `Models/`, `Docs/` |
 | `_Templates/` | Note templates (one per section) |
 
 Each section has an index note (for example [[Systems]]) with a live table of its notes and its open tasks.
@@ -50,5 +55,10 @@ Each section has an index note (for example [[Systems]]) with a live table of it
 - **Graph view** (Ctrl/Cmd+G) is the automatic brain map, coloured by folder. It grows as notes link to each other.
 - [[Brain Map.canvas|Brain Map]] is a hand-arranged canvas. Drag notes onto it and draw arrows. Make extra canvases for map layouts.
 
-## 6. Placeholders
+## 6. Sharing things with Claude
+Send Claude links, screenshots, clips or files in the project chat. Claude files each one as a note in `07 References/` (or `00 Inbox/` if it's unclear where it goes), saves the file in `_Attachments/`, and logs the session in `09 Sessions/`. Before new work, Claude reads `CLAUDE.md` at the repo root, [[Home]] and the latest session notes.
+
+Large videos are better linked than uploaded: GitHub rejects files over 100 MB.
+
+## 7. Placeholders
 Every `Example ….md` note and the example cards on the boards are placeholders tagged `placeholder`. Delete them once you've added real notes.

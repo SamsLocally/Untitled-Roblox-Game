@@ -14,7 +14,7 @@ Back to [[Home]]
 ## All systems
 ```dataview
 TABLE status, priority, owner, updated
-FROM "Systems"
+FROM "02 Systems"
 WHERE type = "system"
 SORT updated DESC
 ```
@@ -22,7 +22,7 @@ SORT updated DESC
 ## Open tasks
 ```dataview
 TASK
-FROM "Systems"
+FROM "02 Systems"
 WHERE !completed
 GROUP BY file.link
 ```

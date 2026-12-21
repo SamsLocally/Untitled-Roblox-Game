@@ -14,7 +14,7 @@ Back to [[Home]]
 ## All rules
 ```dataview
 TABLE status, category, updated
-FROM "Rules"
+FROM "05 Rules"
 WHERE type = "rule"
 SORT updated DESC
 ```
@@ -22,7 +22,7 @@ SORT updated DESC
 ## Open tasks
 ```dataview
 TASK
-FROM "Rules"
+FROM "05 Rules"
 WHERE !completed
 GROUP BY file.link
 ```

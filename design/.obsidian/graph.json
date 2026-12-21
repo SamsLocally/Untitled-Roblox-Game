@@ -1,15 +1,77 @@
 {
-  "search": "-path:_Templates",
+  "search": "-path:_Templates -path:_Attachments",
   "showTags": false,
   "showOrphans": true,
   "colorGroups": [
-    {"query": "path:Systems", "color": {"a": 1, "rgb": 3381759}},
-    {"query": "path:Lore", "color": {"a": 1, "rgb": 10040319}},
-    {"query": "path:Maps", "color": {"a": 1, "rgb": 3394662}},
-    {"query": "path:Rules", "color": {"a": 1, "rgb": 16737843}},
-    {"query": "path:Plans", "color": {"a": 1, "rgb": 16763955}},
-    {"query": "path:Updates", "color": {"a": 1, "rgb": 52428}},
-    {"query": "path:Skills", "color": {"a": 1, "rgb": 16751052}},
-    {"query": "path:References", "color": {"a": 1, "rgb": 10066329}}
+    {
+      "query": "path:\"02 Systems\"",
+      "color": {
+        "a": 1,
+        "rgb": 3381759
+      }
+    },
+    {
+      "query": "path:\"04 Lore\"",
+      "color": {
+        "a": 1,
+        "rgb": 10040319
+      }
+    },
+    {
+      "query": "path:\"03 Maps\"",
+      "color": {
+        "a": 1,
+        "rgb": 3394662
+      }
+    },
+    {
+      "query": "path:\"05 Rules\"",
+      "color": {
+        "a": 1,
+        "rgb": 16737843
+      }
+    },
+    {
+      "query": "path:\"01 Plans\"",
+      "color": {
+        "a": 1,
+        "rgb": 16763955
+      }
+    },
+    {
+      "query": "path:\"06 Updates\"",
+      "color": {
+        "a": 1,
+        "rgb": 52428
+      }
+    },
+    {
+      "query": "path:\"08 Skills\"",
+      "color": {
+        "a": 1,
+        "rgb": 16751052
+      }
+    },
+    {
+      "query": "path:\"07 References\"",
+      "color": {
+        "a": 1,
+        "rgb": 10066329
+      }
+    },
+    {
+      "query": "path:\"00 Inbox\"",
+      "color": {
+        "a": 1,
+        "rgb": 16711680
+      }
+    },
+    {
+      "query": "path:\"09 Sessions\"",
+      "color": {
+        "a": 1,
+        "rgb": 16777215
+      }
+    }
   ]
 }

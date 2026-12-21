@@ -14,7 +14,7 @@ Back to [[Home]]
 ## All updates
 ```dataview
 TABLE status, version, release, updated
-FROM "Updates"
+FROM "06 Updates"
 WHERE type = "update"
 SORT updated DESC
 ```
@@ -22,7 +22,7 @@ SORT updated DESC
 ## Open tasks
 ```dataview
 TASK
-FROM "Updates"
+FROM "06 Updates"
 WHERE !completed
 GROUP BY file.link
 ```

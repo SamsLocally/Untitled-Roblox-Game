@@ -14,7 +14,7 @@ Back to [[Home]]
 ## All lore
 ```dataview
 TABLE status, category, updated
-FROM "Lore"
+FROM "04 Lore"
 WHERE type = "lore"
 SORT updated DESC
 ```
@@ -22,7 +22,7 @@ SORT updated DESC
 ## Open tasks
 ```dataview
 TASK
-FROM "Lore"
+FROM "04 Lore"
 WHERE !completed
 GROUP BY file.link
 ```

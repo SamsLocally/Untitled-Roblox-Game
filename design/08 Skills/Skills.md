@@ -14,7 +14,7 @@ Back to [[Home]]
 ## All skills
 ```dataview
 TABLE status, area, updated
-FROM "Skills"
+FROM "08 Skills"
 WHERE type = "skill"
 SORT updated DESC
 ```
@@ -22,7 +22,7 @@ SORT updated DESC
 ## Open tasks
 ```dataview
 TASK
-FROM "Skills"
+FROM "08 Skills"
 WHERE !completed
 GROUP BY file.link
 ```

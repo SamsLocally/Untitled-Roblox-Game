@@ -13,7 +13,7 @@
   {
    "id": "systems",
    "type": "file",
-   "file": "Systems/Systems.md",
+   "file": "02 Systems/Systems.md",
    "x": 500,
    "y": -40,
    "width": 300,
@@ -23,7 +23,7 @@
   {
    "id": "lore",
    "type": "file",
-   "file": "Lore/Lore.md",
+   "file": "04 Lore/Lore.md",
    "x": 309,
    "y": 304,
    "width": 300,
@@ -33,7 +33,7 @@
   {
    "id": "maps",
    "type": "file",
-   "file": "Maps/Maps.md",
+   "file": "03 Maps/Maps.md",
    "x": -150,
    "y": 447,
    "width": 300,
@@ -43,7 +43,7 @@
   {
    "id": "rules",
    "type": "file",
-   "file": "Rules/Rules.md",
+   "file": "05 Rules/Rules.md",
    "x": -609,
    "y": 304,
    "width": 300,
@@ -53,7 +53,7 @@
   {
    "id": "plans",
    "type": "file",
-   "file": "Plans/Plans.md",
+   "file": "01 Plans/Plans.md",
    "x": -800,
    "y": -40,
    "width": 300,
@@ -63,7 +63,7 @@
   {
    "id": "updates",
    "type": "file",
-   "file": "Updates/Updates.md",
+   "file": "06 Updates/Updates.md",
    "x": -609,
    "y": -384,
    "width": 300,
@@ -73,7 +73,7 @@
   {
    "id": "skills",
    "type": "file",
-   "file": "Skills/Skills.md",
+   "file": "08 Skills/Skills.md",
    "x": -150,
    "y": -527,
    "width": 300,
@@ -83,7 +83,7 @@
   {
    "id": "references",
    "type": "file",
-   "file": "References/References.md",
+   "file": "07 References/References.md",
    "x": 309,
    "y": -384,
    "width": 300,
@@ -115,6 +115,26 @@
    "y": -384,
    "width": 300,
    "height": 80
+  },
+  {
+   "id": "inbox",
+   "type": "file",
+   "file": "00 Inbox/Inbox.md",
+   "x": -650,
+   "y": -850,
+   "width": 300,
+   "height": 80,
+   "color": "1"
+  },
+  {
+   "id": "sessions",
+   "type": "file",
+   "file": "09 Sessions/Sessions.md",
+   "x": 350,
+   "y": -850,
+   "width": 300,
+   "height": 80,
+   "color": "2"
   }
  ],
  "edges": [
@@ -167,6 +187,16 @@
    "id": "e-ub",
    "fromNode": "updates",
    "toNode": "Updates Board"
+  },
+  {
+   "id": "e-inbox",
+   "fromNode": "home",
+   "toNode": "inbox"
+  },
+  {
+   "id": "e-sessions",
+   "fromNode": "home",
+   "toNode": "sessions"
   }
  ]
 }

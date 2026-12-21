@@ -14,7 +14,7 @@ Back to [[Home]]
 ## All maps
 ```dataview
 TABLE status, zone, updated
-FROM "Maps"
+FROM "03 Maps"
 WHERE type = "map"
 SORT updated DESC
 ```
@@ -22,7 +22,7 @@ SORT updated DESC
 ## Open tasks
 ```dataview
 TASK
-FROM "Maps"
+FROM "03 Maps"
 WHERE !completed
 GROUP BY file.link
 ```

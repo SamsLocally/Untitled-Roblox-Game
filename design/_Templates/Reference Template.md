@@ -1,6 +1,7 @@
 ---
 type: reference
 status: inbox
+category: 
 source: 
 link: 
 tags:
@@ -10,10 +11,12 @@ updated: {{date}}
 ---
 # {{title}}
 
-<!-- status options: inbox | reviewed -->
+<!-- status options: inbox | reviewed | used
+     category options: game | art | audio | video | model | doc | tutorial -->
 
 ## What it is
 
 ## What to take from it
 
-## Images / clips
+## Media
+Drop files into `_Attachments/<type>/` and embed them here with `![[file name]]`.

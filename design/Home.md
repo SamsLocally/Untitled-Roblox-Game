@@ -3,48 +3,57 @@ type: index
 tags:
   - index
 ---
-# Game Dashboard
+# 🛰️ Game Dashboard
+*Untitled Roblox Game · sci-fi / SCP roleplay*
 
-> Working title: *Untitled Roblox Game*. Sci-fi / SCP roleplay.
+> [!tip] Start here
+> New stuff goes in [[Inbox]]. Plans live on the [[Plans Board]]. The last session is at the top of [[Sessions]].
 
-## Sections
-| Build | World | Project |
-| --- | --- | --- |
-| [[Systems]] | [[Lore]] | [[Plans]] |
-| [[Maps]] | [[Rules]] | [[Updates]] |
-| [[Skills]] | [[References]] | [[Brain Map.canvas\|Brain Map]] |
+## 🧭 Sections
+| Plan | Build | World | Library |
+| --- | --- | --- | --- |
+| [[Plans]] | [[Systems]] | [[Lore]] | [[References]] |
+| [[Updates]] | [[Maps]] | [[Rules]] | [[Skills]] |
+| [[Plans Board]] | [[Brain Map.canvas\|Brain Map]] | | [[Inbox]] |
+| [[Updates Board]] | | | [[Sessions]] |
 
-**Boards:** [[Plans Board]] · [[Updates Board]]
+---
 
-## In progress
+## 🔨 In progress
 ```dataview
-TABLE type, status, updated
+TABLE type AS Type, status AS Status, updated AS Updated
 FROM -"_Templates"
 WHERE contains(list("in-progress", "building", "testing", "learning"), status)
 SORT updated DESC
 ```
 
-## Recently changed
-```dataview
-TABLE type, status
-FROM -"_Templates"
-WHERE type != "index"
-SORT file.mtime DESC
-LIMIT 10
-```
-
-## Open tasks (whole vault)
+## ✅ Open tasks
 ```dataview
 TASK
 FROM -"_Templates" AND -"Boards"
 WHERE !completed
 GROUP BY file.link
+LIMIT 15
 ```
 
-## Notes by type
-```dataview
-TABLE length(rows) AS Count
-FROM -"_Templates"
-WHERE type AND type != "index"
-GROUP BY type
-```
+> [!note]- 📥 Inbox and recent changes (click to expand)
+> ```dataview
+> LIST
+> FROM "00 Inbox"
+> WHERE type != "index"
+> ```
+> ```dataview
+> TABLE type AS Type, status AS Status
+> FROM -"_Templates"
+> WHERE type != "index"
+> SORT file.mtime DESC
+> LIMIT 10
+> ```
+
+> [!info]- 📊 Notes by type (click to expand)
+> ```dataview
+> TABLE length(rows) AS Count
+> FROM -"_Templates"
+> WHERE type AND type != "index"
+> GROUP BY type
+> ```

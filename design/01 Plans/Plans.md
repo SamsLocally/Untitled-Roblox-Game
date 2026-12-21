@@ -14,7 +14,7 @@ Back to [[Home]]
 ## All plans
 ```dataview
 TABLE status, target, updated
-FROM "Plans"
+FROM "01 Plans"
 WHERE type = "plan"
 SORT updated DESC
 ```
@@ -22,7 +22,7 @@ SORT updated DESC
 ## Open tasks
 ```dataview
 TASK
-FROM "Plans"
+FROM "01 Plans"
 WHERE !completed
 GROUP BY file.link
 ```
