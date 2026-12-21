@@ -8,6 +8,7 @@ created: {{date}}
 updated: {{date}}
 ---
 # {{title}}
+Part of [[Lore]] · Related: 
 
 <!-- status options: draft | canon | scrapped -->
 

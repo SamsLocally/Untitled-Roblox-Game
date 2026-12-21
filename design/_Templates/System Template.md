@@ -9,6 +9,7 @@ created: {{date}}
 updated: {{date}}
 ---
 # {{title}}
+Part of [[Systems]] · Related: 
 
 <!-- status options: idea | planned | in-progress | testing | done -->
 

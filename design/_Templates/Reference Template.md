@@ -10,9 +10,10 @@ created: {{date}}
 updated: {{date}}
 ---
 # {{title}}
+Part of [[References]] · Related: 
 
 <!-- status options: inbox | reviewed | used
-     category options: game | art | audio | video | model | doc | tutorial -->
+     category options: game | art | audio | video | model | doc | tutorial | ui -->
 
 ## What it is
 

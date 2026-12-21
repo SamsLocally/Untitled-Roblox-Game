@@ -1,0 +1,73 @@
+/* Home dashboard: widget-card layout. Applies only to notes with cssclasses: dashboard */
+.dashboard {
+  --file-line-width: 100%;
+  --dash-accent: #5ec8e5;
+  --dash-card: rgba(20, 30, 48, 0.85);
+  --dash-border: rgba(94, 200, 229, 0.18);
+}
+.dashboard .metadata-container,
+.dashboard .inline-title { display: none; }
+
+/* Hero */
+.dashboard .callout[data-callout="hero"] {
+  background: linear-gradient(120deg, #0f1a2b 0%, #15324a 100%);
+  border: 1px solid var(--dash-border);
+  border-radius: 18px;
+  padding: 24px 28px;
+}
+.dashboard .callout[data-callout="hero"] .callout-icon { display: none; }
+.dashboard .callout[data-callout="hero"] .callout-title-inner {
+  font-size: 2.2em; font-weight: 700; color: #f3c9a8;
+}
+
+/* Grid wrapper: invisible, lays its child cards out in columns */
+.dashboard .callout[data-callout="grid"] {
+  background: none; border: none; padding: 0; margin: 12px 0;
+}
+.dashboard .callout[data-callout="grid"] > .callout-title { display: none; }
+.dashboard .callout[data-callout="grid"] > .callout-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 14px;
+}
+.dashboard .callout[data-callout="grid"] > .callout-content > .callout { margin: 0; }
+
+/* Card */
+.dashboard .callout[data-callout="card"] {
+  --callout-color: 94, 200, 229;
+  background: var(--dash-card);
+  border: 1px solid var(--dash-border);
+  border-radius: 14px;
+  padding: 14px 18px;
+  overflow: auto;
+  max-height: 420px;
+}
+.dashboard .callout[data-callout="card"] > .callout-title {
+  border-bottom: 1px solid var(--dash-border);
+  padding-bottom: 8px; margin-bottom: 8px;
+}
+.dashboard .callout[data-callout="card"] .callout-icon { display: none; }
+.dashboard .callout[data-callout="card"] .callout-title-inner {
+  text-transform: uppercase; letter-spacing: 0.06em;
+  font-size: 0.85em; color: #f0a878;
+}
+
+/* Stat tiles: a table inside a "stats" card shows as big numbers */
+.dashboard .callout[data-callout="stats"] {
+  --callout-color: 94, 200, 229;
+  background: var(--dash-card);
+  border: 1px solid var(--dash-border);
+  border-radius: 14px; padding: 14px 18px;
+}
+.dashboard .callout[data-callout="stats"] .callout-icon { display: none; }
+.dashboard .callout[data-callout="stats"] .callout-title-inner {
+  text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.85em; color: #f0a878;
+}
+.dashboard .callout[data-callout="stats"] table { width: 100%; border: none; }
+.dashboard .callout[data-callout="stats"] th {
+  font-size: 0.75em; font-weight: 500; opacity: 0.7; border: none; text-align: center;
+}
+.dashboard .callout[data-callout="stats"] td {
+  font-size: 1.7em; font-weight: 700; color: var(--dash-accent); border: none; text-align: center;
+}
+.dashboard table { margin: 0; }

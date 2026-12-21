@@ -10,6 +10,7 @@ created: 2026-12-21
 updated: 2026-12-21
 ---
 # Example system
+Part of [[Systems]] · Related: 
 
 <!-- status options: idea | planned | in-progress | testing | done -->
 

@@ -8,6 +8,7 @@ created: {{date}}
 updated: {{date}}
 ---
 # {{title}}
+Part of [[Rules]] · Related: 
 
 <!-- status options: draft | active | retired -->
 

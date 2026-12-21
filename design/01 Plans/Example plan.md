@@ -9,6 +9,7 @@ created: 2026-12-21
 updated: 2026-12-21
 ---
 # Example plan
+Part of [[Plans]] · Related: 
 
 <!-- status options: idea | planned | in-progress | done | dropped -->
 

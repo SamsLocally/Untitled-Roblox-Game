@@ -8,6 +8,7 @@ created: {{date}}
 updated: {{date}}
 ---
 # {{title}}
+Part of [[Plans]] · Related: 
 
 <!-- status options: idea | planned | in-progress | done | dropped -->
 

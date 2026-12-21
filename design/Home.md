@@ -1,59 +1,82 @@
 ---
 type: index
+cssclasses:
+  - dashboard
 tags:
   - index
 ---
-# 🛰️ Game Dashboard
-*Untitled Roblox Game · sci-fi / SCP roleplay*
+> [!hero] Untitled Roblox Game
+> Sci-fi / SCP roleplay · `= dateformat(date(today), "cccc, d MMMM yyyy")`
+>
+> [[Inbox|📥 Inbox]] · [[Plans Board|🗂️ Plans board]] · [[Updates Board|🚀 Updates board]] · [[Sessions|🧠 Last session]] · [[README|⚙️ Setup]]
 
-> [!tip] Start here
-> New stuff goes in [[Inbox]]. Plans live on the [[Plans Board]]. The last session is at the top of [[Sessions]].
+> [!grid]
+> > [!stats] 🛰️ Server
+> > | Players online | Peak today | Servers | Uptime |
+> > | :-: | :-: | :-: | :-: |
+> > | `= [[Server Status]].players_online` | `= [[Server Status]].peak_today` | `= [[Server Status]].servers_running` | `= [[Server Status]].uptime` |
+> >
+> > Version `= [[Server Status]].place_version` · checked `= [[Server Status]].last_checked` · [[Server Status|edit]]
+>
+> > [!card] ✅ Open tasks
+> > ```dataview
+> > TASK
+> > FROM -"_Templates" AND -"Boards"
+> > WHERE !completed
+> > GROUP BY file.link
+> > LIMIT 12
+> > ```
+>
+> > [!card] 🕘 Recent files
+> > ```dataview
+> > TABLE WITHOUT ID file.link AS Note, type AS Type
+> > FROM -"_Templates"
+> > WHERE type != "index"
+> > SORT file.mtime DESC
+> > LIMIT 8
+> > ```
 
-## 🧭 Sections
-| Plan | Build | World | Library |
-| --- | --- | --- | --- |
-| [[Plans]] | [[Systems]] | [[Lore]] | [[References]] |
-| [[Updates]] | [[Maps]] | [[Rules]] | [[Skills]] |
-| [[Plans Board]] | [[Brain Map.canvas\|Brain Map]] | | [[Inbox]] |
-| [[Updates Board]] | | | [[Sessions]] |
+> [!grid]
+> > [!card] 🔨 In progress
+> > ```dataview
+> > TABLE WITHOUT ID file.link AS Note, type AS Type, status AS Status
+> > FROM -"_Templates"
+> > WHERE contains(list("in-progress", "building", "testing", "learning"), status)
+> > SORT updated DESC
+> > ```
+>
+> > [!card] 📥 Inbox
+> > ```dataview
+> > LIST
+> > FROM "00 Inbox"
+> > WHERE type != "index"
+> > SORT file.ctime DESC
+> > ```
+>
+> > [!card] 📊 Vault
+> > ```dataview
+> > TABLE WITHOUT ID key AS Type, length(rows) AS Notes
+> > FROM -"_Templates"
+> > WHERE type AND type != "index"
+> > GROUP BY type
+> > ```
 
----
-
-## 🔨 In progress
-```dataview
-TABLE type AS Type, status AS Status, updated AS Updated
-FROM -"_Templates"
-WHERE contains(list("in-progress", "building", "testing", "learning"), status)
-SORT updated DESC
-```
-
-## ✅ Open tasks
-```dataview
-TASK
-FROM -"_Templates" AND -"Boards"
-WHERE !completed
-GROUP BY file.link
-LIMIT 15
-```
-
-> [!note]- 📥 Inbox and recent changes (click to expand)
-> ```dataview
-> LIST
-> FROM "00 Inbox"
-> WHERE type != "index"
-> ```
-> ```dataview
-> TABLE type AS Type, status AS Status
-> FROM -"_Templates"
-> WHERE type != "index"
-> SORT file.mtime DESC
-> LIMIT 10
-> ```
-
-> [!info]- 📊 Notes by type (click to expand)
-> ```dataview
-> TABLE length(rows) AS Count
-> FROM -"_Templates"
-> WHERE type AND type != "index"
-> GROUP BY type
-> ```
+> [!grid]
+> > [!card] 🛠️ Build
+> > - [[Systems]]
+> > - [[Maps]]
+> > - [[Skills]]
+>
+> > [!card] 🌌 World
+> > - [[Lore]]
+> > - [[Rules]]
+>
+> > [!card] 🗺️ Project
+> > - [[Plans]]
+> > - [[Updates]]
+> > - [[Sessions]]
+>
+> > [!card] 📚 Library
+> > - [[References]]
+> > - [[Inbox]]
+> > - Graph view: Ctrl/Cmd + G
