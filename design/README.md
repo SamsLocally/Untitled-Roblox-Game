@@ -31,16 +31,18 @@ Folders are numbered so they sort in a sensible order.
 
 | Folder | What goes in it |
 | --- | --- |
-| `00 Inbox/` | Anything not sorted yet |
-| `01 Plans/` | Roadmaps, milestones, feature plans |
+| `00 Start Here` | What the game is, what's done, what's next, and the rules Claude follows. Read first. |
+| `00 Inbox/` | Anything not sorted yet, plus a quick-ideas list |
+| `01 Plans/` | [[Game Idea]], roadmaps, milestones, feature plans |
 | `02 Systems/` | Gameplay and technical systems |
 | `03 Maps/` | Facilities, zones, level layouts |
 | `04 Lore/` | World, factions, entities, characters |
 | `05 Rules/` | RP rules, team rules, moderation |
-| `06 Updates/` | One note per update or release |
+| `06 Updates/` | One note per release, plus [[Changelog]] and [[Bugs]] |
 | `07 References/` | One note per reference: games, art, audio, video, models, docs, tutorials |
 | `08 Skills/` | What you're learning and resources |
 | `09 Sessions/` | A log of each working session with Claude |
+| `10 Scripts/` | One note per script or module, linked to its system |
 | `Boards/` | Kanban boards |
 | `_Attachments/` | The actual files: `Images/`, `Video/`, `Audio/`, `Models/`, `Docs/` |
 | `_Templates/` | Note templates (one per section) |
@@ -61,7 +63,7 @@ Each section has an index note (for example [[Systems]]) with a live table of it
 Every template starts with `Part of [[Section]] · Related:`. Fill in *Related* with links to other notes (for example a system note links the maps and rules it touches) and the graph connects them. For one note's neighbourhood, open the note and use *Open local graph*.
 
 ## 6. Sharing things with Claude
-Send Claude links, screenshots, clips or files in the project chat. Claude files each one as a note in `07 References/` (or `00 Inbox/` if it's unclear where it goes), saves the file in `_Attachments/`, and logs the session in `09 Sessions/`. Before new work, Claude reads `CLAUDE.md` at the repo root, [[Home]] and the latest session notes.
+Send Claude links, screenshots, clips or files in the project chat. Claude files each one as a note in `07 References/` (or `00 Inbox/` if it's unclear where it goes), saves the file in `_Attachments/`, and logs the session in `09 Sessions/`. Each reference note also gets a breakdown of how it would work in Roblox, research with sources, and takeaways. The full rules are in [[00 Start Here]], which Claude reads first in every chat.
 
 Large videos are better linked than uploaded: GitHub rejects files over 100 MB.
 

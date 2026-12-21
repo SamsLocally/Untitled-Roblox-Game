@@ -9,6 +9,10 @@ Anything not sorted yet: links, screenshots, clips, ideas from chat. Drop it her
 
 Back to [[Home]]
 
+## Quick ideas
+Jot anything here. Claude moves it into the right section later.
+- 
+
 ## Waiting to be sorted
 ```dataview
 TABLE file.ctime AS Added

@@ -8,7 +8,7 @@ tags:
 > [!hero] Untitled Roblox Game
 > Sci-fi / SCP roleplay · `= dateformat(date(today), "cccc, d MMMM yyyy")`
 >
-> [[Inbox|📥 Inbox]] · [[Plans Board|🗂️ Plans board]] · [[Updates Board|🚀 Updates board]] · [[Sessions|🧠 Last session]] · [[README|⚙️ Setup]]
+> [[00 Start Here|📌 Start here]] · [[Inbox|📥 Inbox]] · [[Plans Board|🗂️ Plans board]] · [[Updates Board|🚀 Updates board]] · [[Sessions|🧠 Last session]] · [[README|⚙️ Setup]]
 
 > [!grid]
 > > [!stats] 🛰️ Server
@@ -65,6 +65,7 @@ tags:
 > > [!card] 🛠️ Build
 > > - [[Systems]]
 > > - [[Maps]]
+> > - [[Scripts]]
 > > - [[Skills]]
 > > - [[Rojo setup|Rojo sync]]
 >
@@ -74,7 +75,10 @@ tags:
 >
 > > [!card] 🗺️ Project
 > > - [[Plans]]
+> > - [[Game Idea]]
 > > - [[Updates]]
+> > - [[Changelog]]
+> > - [[Bugs]]
 > > - [[Sessions]]
 >
 > > [!card] 📚 Library
