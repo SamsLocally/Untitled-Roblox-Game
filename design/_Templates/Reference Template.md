@@ -15,9 +15,28 @@ Part of [[References]] · Related:
 <!-- status options: inbox | reviewed | used
      category options: game | art | audio | video | model | doc | tutorial | ui -->
 
-## What it is
+## What's in it
 
-## What to take from it
+
+## Breakdown for Roblox
+- **Mechanics:** 
+- **UI:** 
+- **Layout:** 
+- **Style:** 
+- **Scripting ideas:** 
+
+## Research
+Anything unfamiliar: the game it's from, how the feature is usually built.
+- 
+
+Sources:
+- 
+
+## Takeaways for the game
+- 
+
+## Related systems
+- [[ ]]
 
 ## Media
 Drop files into `_Attachments/<type>/` and embed them here with `![[file name]]`.

@@ -2,19 +2,11 @@
 
 Realistic sci-fi / SCP roleplay game for Roblox. Design lives in the Obsidian vault at `design/` (see `design/README.md`).
 
-## Before starting work
-1. Read `design/Home.md`.
-2. Read the three most recent notes in `design/09 Sessions/` for past decisions and open follow-ups.
-3. Read the section index notes relevant to the task.
+**Always read `design/00 Start Here.md` before doing anything else.** It holds the current state of the game, what's next, and the rules to follow, including how to file references Sam sends and what to update after every session.
 
-## When Sam shares something (link, image, video, file, idea)
-- Save the file under `design/_Attachments/<Images|Video|Audio|Models|Docs>/`. Link large videos (over ~50 MB) instead of committing them.
-- Create a note from `design/_Templates/` in the matching section. Resources go to `design/07 References/` with `category` set. If unclear, put it in `design/00 Inbox/`.
-- Link the new note to related notes with `[[...]]`.
-
-## At the end of a session
-- Add or update `design/09 Sessions/YYYY-MM-DD.md` from the Session template: what we worked on, decisions, what was added, follow-ups.
-
-## Rules
+Quick summary of those rules (Start Here wins if they differ):
+- Before work: read `design/00 Start Here.md`, `design/Home.md` and the latest note in `design/09 Sessions/`.
+- References Sam sends: file under `design/_Attachments/`, make a note in `design/07 References/` from the template, break it down for Roblox, research with sources, add takeaways, link related Systems notes.
+- After every session: update `00 Start Here`, `06 Updates/Changelog.md`, `06 Updates/Bugs.md`, and the session log in `09 Sessions/`.
 - Keep frontmatter fields (`type`, `status`, `tags`, dates) on every note: Dataview trackers depend on them.
 - Don't invent game plans or lore unless Sam asks.
