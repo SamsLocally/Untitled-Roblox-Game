@@ -67,5 +67,8 @@ Send Claude links, screenshots, clips or files in the project chat. Claude files
 
 Large videos are better linked than uploaded: GitHub rejects files over 100 MB.
 
-## 7. Placeholders
+## 7. Code and Rojo
+Game scripts live in `src/` at the repo root, not in this vault. Rojo syncs them into Studio. Install and daily steps: [[Rojo setup]].
+
+## 8. Placeholders
 Every `Example ….md` note and the example cards on the boards are placeholders tagged `placeholder`. Delete them once you've added real notes.

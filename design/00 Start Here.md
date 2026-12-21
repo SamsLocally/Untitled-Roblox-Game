@@ -15,10 +15,11 @@ A realistic sci-fi / SCP roleplay game for Roblox, focused on in-depth RP rather
 ## What's done
 - Design vault set up: dashboard ([[Home]]), sections, templates, trackers, boards.
 - Reference library and session log in place.
+- Rojo project set up: scripts in `src/` sync into Studio ([[Rojo setup]]).
 
 ## What's next
 - [ ] Sam: fill in [[Game Idea]]
-- [ ] Set up Rojo so scripts live in the repo (see [[Scripts]])
+- [ ] Sam: install Rojo and check sync ([[Rojo setup]])
 
 ## Rules for Claude
 **Every chat**

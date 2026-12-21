@@ -15,4 +15,5 @@ Running log of changes, newest first. Game releases get their own note in [[Upda
 
 ## 2026-12-21
 - Added: design vault, [[Home]] dashboard, section trackers, Kanban boards, reference library, [[Sessions]] log.
+- Added: Rojo project in `src/` and [[Rojo setup]] guide.
 - Added: [[00 Start Here]], [[Game Idea]], [[Bugs]], this changelog, [[Scripts]] section.

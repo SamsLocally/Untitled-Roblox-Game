@@ -67,6 +67,7 @@ tags:
 > > - [[Maps]]
 > > - [[Scripts]]
 > > - [[Skills]]
+> > - [[Rojo setup|Rojo sync]]
 >
 > > [!card] 🌌 World
 > > - [[Lore]]

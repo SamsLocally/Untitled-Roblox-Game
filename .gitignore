@@ -1,0 +1,16 @@
+# Roblox Studio
+*.rbxl.lock
+*.rbxlx.lock
+
+# Rojo / Luau tooling
+sourcemap.json
+
+# Obsidian per-device state
+design/.obsidian/workspace.json
+design/.obsidian/workspace-mobile.json
+design/.trash/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
