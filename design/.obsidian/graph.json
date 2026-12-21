@@ -1,0 +1,15 @@
+{
+  "search": "-path:_Templates",
+  "showTags": false,
+  "showOrphans": true,
+  "colorGroups": [
+    {"query": "path:Systems", "color": {"a": 1, "rgb": 3381759}},
+    {"query": "path:Lore", "color": {"a": 1, "rgb": 10040319}},
+    {"query": "path:Maps", "color": {"a": 1, "rgb": 3394662}},
+    {"query": "path:Rules", "color": {"a": 1, "rgb": 16737843}},
+    {"query": "path:Plans", "color": {"a": 1, "rgb": 16763955}},
+    {"query": "path:Updates", "color": {"a": 1, "rgb": 52428}},
+    {"query": "path:Skills", "color": {"a": 1, "rgb": 16751052}},
+    {"query": "path:References", "color": {"a": 1, "rgb": 10066329}}
+  ]
+}
