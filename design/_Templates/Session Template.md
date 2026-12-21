@@ -6,6 +6,7 @@ tags:
   - session
 ---
 # Session {{date}}
+Part of [[Sessions]] · Related: 
 
 ## What we worked on
 - 

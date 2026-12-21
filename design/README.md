@@ -22,7 +22,9 @@ Settings, Community plugins, Turn on community plugins, Browse. Install and enab
 | **Kanban** | [[Plans Board]] and [[Updates Board]]. |
 | **Obsidian Git** (optional) | Commit and pull from inside Obsidian, so Claude's changes and yours stay in sync. |
 
-Templates, Canvas and Graph view are built in and already switched on.
+Templates and Graph view are built in and already switched on.
+
+Then turn on the dashboard style: Settings, Appearance, CSS snippets, switch on **dashboard**. Without it, [[Home]] still works but shows plain boxes instead of cards.
 
 ## 3. How the vault is laid out
 Folders are numbered so they sort in a sensible order.
@@ -43,6 +45,8 @@ Folders are numbered so they sort in a sensible order.
 | `_Attachments/` | The actual files: `Images/`, `Video/`, `Audio/`, `Models/`, `Docs/` |
 | `_Templates/` | Note templates (one per section) |
 
+[[Server Status]] holds the server numbers shown on Home (placeholders for now).
+
 Each section has an index note (for example [[Systems]]) with a live table of its notes and its open tasks.
 
 ## 4. Adding a note
@@ -51,9 +55,10 @@ Each section has an index note (for example [[Systems]]) with a live table of it
 3. Fill in the properties at the top. `status` drives the trackers; the allowed values are listed in a comment under the title.
 4. Link related notes with `[[Note name]]`. Links are what build the brain map.
 
-## 5. Brain map
-- **Graph view** (Ctrl/Cmd+G) is the automatic brain map, coloured by folder. It grows as notes link to each other.
-- [[Brain Map.canvas|Brain Map]] is a hand-arranged canvas. Drag notes onto it and draw arrows. Make extra canvases for map layouts.
+## 5. Brain map (connections)
+**Graph view** (Ctrl/Cmd+G) is the brain map. It draws a line for every `[[wiki link]]` between notes, coloured by folder.
+
+Every template starts with `Part of [[Section]] · Related:`. Fill in *Related* with links to other notes (for example a system note links the maps and rules it touches) and the graph connects them. For one note's neighbourhood, open the note and use *Open local graph*.
 
 ## 6. Sharing things with Claude
 Send Claude links, screenshots, clips or files in the project chat. Claude files each one as a note in `07 References/` (or `00 Inbox/` if it's unclear where it goes), saves the file in `_Attachments/`, and logs the session in `09 Sessions/`. Before new work, Claude reads `CLAUDE.md` at the repo root, [[Home]] and the latest session notes.

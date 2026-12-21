@@ -8,6 +8,7 @@ created: {{date}}
 updated: {{date}}
 ---
 # {{title}}
+Part of [[Skills]] · Related: 
 
 <!-- status options: learning | comfortable | mastered -->
 

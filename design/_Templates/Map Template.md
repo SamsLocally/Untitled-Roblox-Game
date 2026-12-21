@@ -8,6 +8,7 @@ created: {{date}}
 updated: {{date}}
 ---
 # {{title}}
+Part of [[Maps]] · Related: 
 
 <!-- status options: idea | blockout | building | polish | done -->
 

@@ -10,6 +10,7 @@ created: 2026-12-21
 updated: 2026-12-21
 ---
 # Example update
+Part of [[Updates]] · Related: 
 
 <!-- status options: planned | in-progress | released -->
 
